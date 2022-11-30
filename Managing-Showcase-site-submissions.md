@@ -1,5 +1,3 @@
-# Manage Showcase Site submissions
-
 We use the JetPack contact form plugin to accept showcase site submissions.
 
 ### Viewing Submissions 
