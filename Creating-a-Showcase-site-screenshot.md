@@ -30,7 +30,5 @@ https://d.pr/i/SgJPo8
  - Add custom field `screenshot`, paste `img` URL.
  - Save Post 
 
-Note: We are using Jetpack so upload a `jpeg`/`png`. Jetpack will convert those to `webp` on the fly.
-
 ### Example
 <img width="400" alt="Screen Shot 2022-11-30 at 10 29 38 AM" src="https://user-images.githubusercontent.com/1657336/204685318-f79ab206-b3d8-4d96-8471-ac0af035743a.png">
