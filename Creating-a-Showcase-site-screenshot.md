@@ -18,7 +18,7 @@ I think the best and most consistent way is to use Google Chrome Developer tools
  - Type "Capture screenshot"
  - Selected it in the menu, hit `enter`
  - The file will be saved to your downloads folder.
- - The saved file will be `.png`, however we want to convert it to `jpg`. That will make sure JetPack serves optimized webp versions.
+ - The saved file will be `.png`, however we want to convert it to `.jpg`. That will make sure JetPack serves optimized webp versions.
 
 Demo Video:
 https://d.pr/i/SgJPo8
