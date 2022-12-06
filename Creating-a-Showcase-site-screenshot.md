@@ -31,4 +31,4 @@ https://d.pr/i/SgJPo8
  - Save Post 
 
 ### Example
-<img width="400" alt="Screen Shot 2022-11-30 at 10 29 38 AM" src="https://user-images.githubusercontent.com/1657336/204685318-f79ab206-b3d8-4d96-8471-ac0af035743a.png">
+<img width="400" alt="Screen Shot 2022-12-06 at 3 39 26 PM" src="https://user-images.githubusercontent.com/1657336/205839501-7795c6d5-9486-4184-b6fa-f74c1b1e8a4a.png">
