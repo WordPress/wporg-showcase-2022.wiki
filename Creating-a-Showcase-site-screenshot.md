@@ -11,12 +11,10 @@ The best and most consistent way is to use Google Chrome Developer tools:
   * Select "Inspect" from the menu
 * Toggle Responsive view
 * If you're taking a **desktop-size** screenshot:
-  * If you are on a 2x high resolution screen (such as on a Macbook), set Dimensions to 1920 x 1080.
-  * If you are on a 1x low resolution screen, set Dimensions to 3840 x 2160. 
+  * Set Dimensions to 1920 x 1080.
   * In practice, both of these should take a screenshot in the same resolution, full 4K resolution of logical pixels.
 * If you're taking a **mobile-size** screenshot:
-  * If you are on a 2x high resolution screen (such as on a Macbook), set Dimensions to 160 x 300.
-  * If you are on a 1x low resolution screen, set Dimensions to 320 x 600. 
+  * Set Dimensions to 320 x 600. 
 * Take a screenshot using Developer Tools built in screenshot service
 * Mac: `Command` + `Shift` + `P`
 * Type "Capture screenshot"
