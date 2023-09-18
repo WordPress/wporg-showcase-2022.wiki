@@ -6,26 +6,26 @@ The theme uses live snapshots provided by mShots as the base. However, the servi
 
 The best and most consistent way is to use Google Chrome Developer tools:
 
-* Open your Google Chrome Web browser and toggle the developer tools.
+* Open Google Chrome or Firefox and toggle the developer tools.
   * Right click
   * Select "Inspect" from the menu
 * Toggle Responsive view
+* Ensure the "DPR" is set to 2
 * If you're taking a **desktop-size** screenshot:
   * Set Dimensions to 1920 x 1080.
-  * In practice, both of these should take a screenshot in the same resolution, full 4K resolution of logical pixels.
 * If you're taking a **mobile-size** screenshot:
-  * Set Dimensions to 320 x 600. 
-* Take a screenshot using Developer Tools built in screenshot service
-* Mac: `Command` + `Shift` + `P`
-* Type "Capture screenshot"
-* Selected it in the menu, hit `Enter`
-* The file will be saved to your downloads folder.
-* The saved file will be .png, however we want to convert it to .jpg. That will make sure Jetpack serves optimized webp versions.
+  * Set Dimensions to 375 x 667.
+* Take a screenshot
+  * Chrome: Click the vertical dots menu on the top right, select "Capture screenshot"
+    <img width="894" alt="" src="https://github.com/WordPress/wporg-showcase-2022/assets/541093/7594b8ce-f475-4ac1-87da-6b5eb63b54cd">
 
-Repeat this process for both **desktop** and **mobile** sizes.
+  * Firefox: Click the camera in the top right, next to the cog icon
+    <img width="832" alt="" src="https://github.com/WordPress/wporg-showcase-2022/assets/541093/3dfdfb1f-a103-4ab9-8a4d-b225c488b6a3">
 
-Note that Firefox can also take screenshots using a similar flow. Here's a demo video showing how to use the Chrome web-inspector: https://d.pr/i/SgJPo8
+* The file will be saved to your Downloads (Chrome) or Pictures (Firefox) folder.
+* If you can, optimize the image with something like [ImageOptim](https://imageoptim.com/mac).
 
+Here's a demo video showing how to use the Chrome web-inspector: https://d.pr/i/SgJPo8
 
 ## Best practices
 
@@ -39,11 +39,8 @@ The goal of taking manual screenshots is to ensure better quality screenshots th
 
 In general, use common sense to evaluate the end result, and if your setup doesn't allow a great result, perhaps defer to the mShots default, or ask for assistance.
 
+## How to associate the screenshots to a site
 
-## How to associate screenshot to Post
+When editing a site, use the "Screenshots" panel in the document sidebar. This works just like the Featured Image uploader. Upload your Desktop screenshot to the desktop field, and the mobile screenshot to the mobile field.
 
-* Upload the image to your media library
-* Copy `img` URL.
-* View Post
-* Add custom field `screenshot`, paste `img` URL.
-* Save Post
+By default, if an image is uploaded, the page header for that site will use a selected color from the image for the background color. Change that by disabling the toggle and entering in a custom hex color.
