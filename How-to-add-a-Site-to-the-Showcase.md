@@ -1,28 +1,27 @@
-Each site contains the following information:
+Each site contains the following information.
+
 - Post Title
 - Post Content
-- Associated `Tag`, `Category`
-- Custom Fields
-  - `domain`
-  - `screenshot`  
-  - `author`
-  - `country`
-  - `theme`
-  - `date_launched`
+- Associated tags, categories, and flavor
+- Domain
+
+The following are optional, but it's better to have as much of this information as possible.
+
+- Country
+- Author
+- Theme name
+
+By default, the Showcase will automatically grab screenshots using the domain entered. If the generated screenshots are not showing the site in its best light, manual screenshots can be added.
+
+- [Two screenshots](https://github.com/WordPress/wporg-showcase-2022/wiki/Creating-a-Showcase-site-screenshot)
+- A feature color to use in the header behind the site screenshots
+
+### Entering Content
+
+Sites are posts in the Showcase site. To add a new site, create a new post.
+
+The title and content should be entered in the post like regular WordPress content. Use the document sidebar to add all the other information. There are panels for Screenshots, Site Information, Categories, Tags, and Flavors.
 
 ### Custom Fields
 
-The site submission should include all the data necessary to create a site seeing that all fields are required on the form.
-
-Add these custom fields to each post:
-
-| Field | Description | Example |
-| --- | --- | --- |
-| `domain` (Required) | URL of the site | https://www.wordpress.org  |
-| `screenshot` | URL of image that replaces the auto-generated thumbnail ([Context](https://github.com/WordPress/wporg-showcase-2022/issues/31)) | https://www.wordpress.org/images/wordpressorg.png  |
-| `author` | Author Name | Jack Nickleson |
-| `country` | Location of site | Spain |
-| `theme` | Name of the theme | Twenty Twenty-Two |
-| `date_launched` | The date when the site was launched. | November 12, 2021 |
-
-For help on adding custom fields, see [Custom Fields](https://wordpress.org/support/article/custom-fields/)
+Do not open the Custom Fields panel, it will interfere with the sidebar UI.
